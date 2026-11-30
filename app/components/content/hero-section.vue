@@ -85,6 +85,7 @@ const latestNewsDate = computed(() => {
 				format="webp"
 				sizes="sm:100vw md:50vw xl:640px"
 				fetchpriority="high"
+				:preload="{ fetchPriority: 'high' }"
 				:src="props.images[0]?.src"
 			/>
 		</div>
