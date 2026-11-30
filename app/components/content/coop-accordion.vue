@@ -17,7 +17,7 @@ const items = [
 		<UAccordion
 			:items="items"
 			:ui="{
-				label: 'ml-2 font-heading group-hover:border-b',
+				label: 'ml-2 font-heading border-b border-transparent group-hover:border-current',
 				root: 'rounded-xl border border-neutral-200 bg-neutral-50 hover:bg-neutral-100 transition-colors px-4',
 				trigger: 'py-4 text-base font-semibold',
 				trailingIcon: 'text-neutral-500',
