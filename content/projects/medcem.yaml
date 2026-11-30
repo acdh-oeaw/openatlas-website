@@ -7,8 +7,10 @@ domainTags:
 image: /assets/images/projects/medcem.png
 logos:
   - imageSource: /assets/images/msmt.png
+    name: Czech Ministry of Education, Youth and Sports
     imageLink: https://msmt.gov.cz/
   - imageSource: /assets/images/arup.jpg
+    name: Institute of Archaeology of the Czech Academy of Sciences, Prague
     imageLink: https://www.arup.cas.cz/
 pi: Stefan Eichert
 presentationSite: https://thanados.net/

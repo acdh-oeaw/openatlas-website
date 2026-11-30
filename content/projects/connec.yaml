@@ -9,12 +9,16 @@ domainTags:
 image: /assets/images/projects/connec.jpg
 logos:
   - imageSource: /assets/images/rhul.png
+    name: Royal Holloway, University of London
     imageLink: https://www.royalholloway.ac.uk/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/erc.png
+    name: European Research Council
     imageLink: https://erc.europa.eu/homepage
 pi: David Natal
 presentationSite: https://discover-connec.openatlas.eu/

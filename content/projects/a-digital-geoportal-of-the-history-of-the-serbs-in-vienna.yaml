@@ -7,20 +7,28 @@ domainTags:
 image: /assets/images/projects/geoportal.png
 logos:
   - imageSource: /assets/images/wien-kultur.jpg
+    name: City of Vienna, Cultural Affairs
     imageLink: https://www.wien.gv.at/kontakt/ma07
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at
   - imageSource: /assets/images/imafo.png
+    name: Institute for Medieval Research
     imageLink: https://www.oeaw.ac.at/imafo/
   - imageSource: /assets/images/byzantine-research.jpg
+    name: Institute for Medieval Research, Division of Byzantine Research
     imageLink: https://www.oeaw.ac.at/byzanz/
   - imageSource: /assets/images/ait.jpg
+    name: AIT Austrian Institute of Technology
     imageLink: https://www.ait.ac.at/
   - imageSource: /assets/images/bcm.png
-    imageLink: mgb.org.rs
+    name: Belgrade City Museum
+    imageLink: https://mgb.org.rs/
   - imageSource: /assets/images/nls.jpg
+    name: National Library of Serbia
     imageLink: https://www.nb.rs/
   - imageSource: /assets/images/biblioteka-matice-srpske.png
+    name: Matica Srpska Library
     imageLink: https://www.bms.rs/
 pi: 'Mihailo Popović '
 presentationSite: https://geoportal.orthodoxes-europa.at/

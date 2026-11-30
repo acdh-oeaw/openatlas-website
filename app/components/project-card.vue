@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import type { ProjectsCollectionItem } from "@nuxt/content";
-import { unknown } from "valibot";
 
 const props = defineProps<{
 	project: ProjectsCollectionItem | undefined;
@@ -24,13 +23,21 @@ const props = defineProps<{
 						v-if="props.project.image"
 						:src="props.project.image"
 						:alt="props.project.title"
+						width="240"
+						densities="x1 x2"
+						format="webp"
+						loading="lazy"
 						class="w-60 object-cover"
 					/>
 				</NuxtLink>
 				<NuxtImg
-					v-else="props.project.image"
+					v-else-if="props.project.image"
 					:src="props.project.image"
 					:alt="props.project.title"
+					width="240"
+					densities="x1 x2"
+					format="webp"
+					loading="lazy"
 					class="w-60 object-cover"
 				/>
 				<div class="text-xs text-gray-400 mt-2 max-w-60 text-center break-words">
@@ -91,17 +98,25 @@ const props = defineProps<{
 								rel="noopener noreferrer"
 								class="flex h-10 lg:h-20 items-center justify-center"
 							>
-								<img
+								<NuxtImg
 									:src="logo.imageSource"
-									alt=""
+									:alt="logo.name ?? ''"
+									height="40"
+									densities="x1 x2"
+									:format="logo.imageSource.endsWith('.svg') ? undefined : 'webp'"
+									loading="lazy"
 									class="block max-w-full h-10 w-auto object-contain hover:opacity-80 transition duration-200"
 								/>
 							</NuxtLink>
 
-							<img
+							<NuxtImg
 								v-else
 								:src="logo.imageSource"
-								alt=""
+								:alt="logo.name ?? ''"
+								height="40"
+								densities="x1 x2"
+								:format="logo.imageSource.endsWith('.svg') ? undefined : 'webp'"
+								loading="lazy"
 								class="block max-w-full h-10 w-auto object-contain"
 							/>
 						</div>

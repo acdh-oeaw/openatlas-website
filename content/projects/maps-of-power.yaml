@@ -7,16 +7,22 @@ domainTags:
 image: /assets/images/mop.jpg
 logos:
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/imafo.png
+    name: Institute for Medieval Research
     imageLink: https://www.oeaw.ac.at/imafo/
   - imageSource: /assets/images/fwf.png
+    name: Austrian Science Fund
     imageLink: https://www.fwf.ac.at/
   - imageSource: /assets/images/byzantine-research.jpg
+    name: Institute for Medieval Research, Division of Byzantine Research
     imageLink: https://www.oeaw.ac.at/byzanz/
   - imageSource: /assets/images/tib.png
+    name: Tabula Imperii Byzantini
     imageLink: https://tib.oeaw.ac.at/
   - imageSource: /assets/images/uai.jpg
+    name: Union Académique Internationale
     imageLink: http://www.uai-iua.org/en
 pi: 'Mihailo St. Popović '
 statusTags:

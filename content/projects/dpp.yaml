@@ -7,10 +7,13 @@ domainTags:
 image: /assets/images/projects/dpp.jpg
 logos:
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/imafo.png
+    name: Institute for Medieval Research
     imageLink: https://www.oeaw.ac.at/imafo/
   - imageSource: /assets/images/uni_vienna.png
+    name: University of Vienna
     imageLink: https://www.univie.ac.at/
 pi: Mihailo Popović
 presentationSite: ''

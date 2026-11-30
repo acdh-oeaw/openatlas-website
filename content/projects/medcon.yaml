@@ -7,8 +7,10 @@ domainTags:
 image: /assets/images/projects/medcon.png
 logos:
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/imafo.png
+    name: Institute for Medieval Research
     imageLink: https://www.oeaw.ac.at/imafo/
 pi: ' Johannes Preiser-Kapeller '
 statusTags:

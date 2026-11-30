@@ -6,14 +6,19 @@ domainTags:
 image: /assets/images/projects/wheim.png
 logos:
   - imageSource: /assets/images/welterbe.png
+    name: World Heritage Hallstatt-Dachstein Salzkammergut
     imageLink: https://www.welterbe-salzkammergut.at/
   - imageSource: /assets/images/TU_Wien.png
+    name: TU Wien
     imageLink: https://www.tuwien.at/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/BMWKMS.png
+    name: Austrian Federal Ministry for Housing, Arts, Culture, Media and Sport
     imageLink: https://www.bmwkms.gv.at/
 pi: Bernd Paulowitz
 presentationSite: ''

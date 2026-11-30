@@ -7,12 +7,16 @@ domainTags:
 image: /assets/images/thanados.png
 logos:
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/oeai.png
+    name: Austrian Archaeological Institute
     imageLink: https://www.oeaw.ac.at/oeai/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/nhm.jpg
+    name: Natural History Museum Vienna
     imageLink: https://www.nhm.at/
 pi: 'Stefan Eichert, Nina Richards '
 presentationSite: https://thanados.net/
