@@ -7,7 +7,7 @@ usePageMetadata({
 </script>
 
 <template>
-	<MainContent class="container grid content-start py-8">
+	<MainContent class="container grid content-start gap-8 py-8">
 		<PageTitle>{{ t("ImprintPage.title") }}</PageTitle>
 		<Imprint />
 	</MainContent>
