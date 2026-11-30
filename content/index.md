@@ -85,7 +85,7 @@ imageSide: right
 ---
 ## Interested in a cooperation?
 
-Although our software is freely available on [GitHub](https://github.com/craws/OpenAtlas), not every project has the internal resources to cover all the aspects needed for successfully using the complex software (e.g. setting up a web server and OpenAtlas itself, updates and backups, development of new features, etc.). It is therefore possible, to cooperate with the OpenAtlas team via the [ACDH](https://www.oeaw.ac.at/acdh), an institute of the [Austrian Academy of Sciences](https://www.oeaw.ac.at/), if budget is available. Discover our current and former cooperations [here](/cooperations).
+Although our software is freely available on [GitHub](https://github.com/craws/OpenAtlas), not every project has the internal resources to cover all the aspects needed for successfully using the complex software (e.g. setting up a web server and OpenAtlas itself, updates and backups, development of new features, etc.). It is therefore possible, to cooperate with the OpenAtlas team via the [ACDH](https://www.oeaw.ac.at/acdh), an institute of the [Austrian Academy of Sciences](https://www.oeaw.ac.at/), if budget is available. Discover our current and former [cooperations](/cooperations).
 ::
 
 ::text-section{image="/assets/images/work-together.png" variant="default" image-side="right"}
@@ -107,27 +107,37 @@ The data visualizations are automatically rendered, allowing the research data t
 ---
 logos:
   - image: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     href: https://www.oeaw.ac.at/
   - image: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     href: https://www.oeaw.ac.at/acdh
   - image: /assets/images/imafo.png
+    name: Institute for Medieval Research
     href: https://www.oeaw.ac.at/imafo/
   - image: /assets/images/rhul.png
+    name: Royal Holloway, University of London
     href: https://www.royalholloway.ac.uk/
   - image: /assets/images/jgu.png
+    name: Johannes Gutenberg University Mainz
     href: https://www.uni-mainz.de/
   - image: /assets/images/nhm.jpg
+    name: Natural History Museum Vienna
     href: https://www.nhm.at/
   - image: /assets/images/lbi.jpg
+    name: Ludwig Boltzmann Institute for Archaeological Prospection and Virtual Archaeology
     href: https://archpro.lbg.ac.at/
   - image: /assets/images/univie.svg
+    name: University of Vienna
     href: https://www.univie.ac.at/
   - image: /assets/images/erc.png
+    name: European Research Council
     href: https://erc.europa.eu/homepage
   - image: /assets/images/fwf.png
+    name: Austrian Science Fund
     href: https://www.fwf.ac.at/
 ---
-OpenAtlas was and is funded by several [cooperations](https://openatlas.eu/projects), grants, institutes and departments:
+OpenAtlas was and is funded by several [cooperations](/cooperations), grants, institutes and departments:
 ::
 
 ::gap-block

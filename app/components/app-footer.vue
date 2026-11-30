@@ -108,9 +108,10 @@ const demoLinks = computed(() => {
 							<NuxtImg
 								alt=""
 								class="block w-50 max-w-full object-contain"
-								preload
+								loading="lazy"
 								src="/assets/images/oad-logo-dark.png"
 							/>
+							<span class="sr-only">{{ t("AppFooter.links.home") }}</span>
 						</NuxtLink>
 						<ul class="flex flex-col gap-2" role="list">
 							<li>

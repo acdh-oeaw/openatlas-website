@@ -5,7 +5,11 @@ import type { WebSite, WithContext } from "schema-dts";
 const env = useRuntimeConfig();
 const locale = useLocale();
 const t = useTranslations();
-const basePath = removeTrailingSlash(env.app.baseURL);
+/**
+ * `removeTrailingSlash("/")` returns "/", which would produce protocol-relative urls like
+ * "//favicon.ico".
+ */
+const basePath = env.app.baseURL === "/" ? "" : removeTrailingSlash(env.app.baseURL);
 function withBasePath(pathname: string) {
 	if (basePath.length !== 0) {
 		return `${basePath}${pathname}`;

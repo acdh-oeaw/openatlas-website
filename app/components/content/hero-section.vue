@@ -13,7 +13,6 @@ const { data: latestNews } = await useAsyncData("homepage-latest-news", () =>
 );
 
 const latestNewsDate = computed(() => {
-	console.log("Latest news:", latestNews.value);
 	return latestNews.value?.path.match(/(\d{4}-\d{2}-\d{2})/)?.[0];
 });
 </script>
@@ -27,7 +26,7 @@ const latestNewsDate = computed(() => {
 			]"
 		>
 			<div v-if="props.logo">
-				<NuxtImg class="block w-36 max-w-full md:w-44" preload :src="props.logo" />
+				<NuxtImg class="block w-36 max-w-full md:w-44" alt="" preload :src="props.logo" />
 			</div>
 			<slot />
 			<div
@@ -51,7 +50,7 @@ const latestNewsDate = computed(() => {
 
 			<NuxtImg
 				v-if="props.images && props.images.length > 1"
-				:alt="props.images[1]?.alt"
+				:alt="props.images[1]?.alt ?? ''"
 				class="my-5 block w-full max-w-full object-contain md:my-7"
 				preload
 				:src="props.images[1]?.src"
@@ -70,9 +69,9 @@ const latestNewsDate = computed(() => {
 
 					<NuxtLink
 						href="/news"
-						class="mt-2 block transition-opacity hover:opacity-80 cursour-pointer"
+						class="mt-2 block transition-opacity hover:opacity-80 cursor-pointer"
 					>
-						<span class="text-sm font-semibold text-primary opacity-80"> read more </span>
+						<span class="text-sm font-semibold text-primary"> Read all news </span>
 					</NuxtLink>
 				</div>
 			</div>
@@ -81,9 +80,11 @@ const latestNewsDate = computed(() => {
 		<div class="min-w-0">
 			<NuxtImg
 				v-if="props.images?.length"
-				:alt="props.images[0]?.alt"
+				:alt="props.images[0]?.alt ?? ''"
 				class="block aspect-square w-full max-w-full object-contain"
-				preload
+				format="webp"
+				sizes="sm:100vw md:50vw xl:640px"
+				fetchpriority="high"
 				:src="props.images[0]?.src"
 			/>
 		</div>

@@ -2,6 +2,7 @@
 const props = defineProps<{
 	logo?: string;
 	image?: string;
+	imageAlt?: string;
 	video?: string;
 	buttonLinks?: Array<{ title: string; link: string }>;
 	reverse?: boolean;
@@ -32,8 +33,10 @@ const props = defineProps<{
 				<NuxtImg
 					v-else-if="props.image"
 					:src="props.image"
-					:alt="props.image"
-					preload
+					:alt="props.imageAlt ?? ''"
+					format="webp"
+					sizes="sm:100vw md:50vw xl:640px"
+					loading="lazy"
 					class="absolute inset-0 z-50 object-cover size-full rounded-3xl bg-white"
 				/>
 			</div>
