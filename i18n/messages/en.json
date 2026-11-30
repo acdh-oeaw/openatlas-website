@@ -66,12 +66,14 @@
 	},
 	"OpenAtlasPage": {
 		"meta": {
+			"description": "OpenAtlas is an open source database software developed especially to acquire, edit and manage research data from various fields of humanities like history, archaeology and cultural heritage.",
 			"title": "OpenAtlas"
 		},
 		"title": "OpenAtlas"
 	},
 	"DiscoveryPage": {
 		"meta": {
+			"description": "OpenAtlas Discovery is a presentation site template that makes research data managed in OpenAtlas accessible, visual and configurable.",
 			"title": "OpenAtlas Discovery"
 		},
 		"title": "Discovery"

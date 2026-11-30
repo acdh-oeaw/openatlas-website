@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { createUrl, isNonEmptyString, removeTrailingSlash } from "@acdh-oeaw/lib";
 import inter from "@fontsource-variable/inter/files/inter-latin-standard-normal.woff2?url";
-import type { WebSite, WithContext } from "schema-dts";
+import type { Organization, WebSite } from "schema-dts";
 const env = useRuntimeConfig();
 const locale = useLocale();
 const t = useTranslations();
@@ -62,15 +62,38 @@ useHead({
 		}
 		return meta;
 	}),
-	script: computed(() => {
-		const jsonLd: WithContext<WebSite> = {
-			"@context": "https://schema.org",
-			"@type": "WebSite",
-			name: t("DefaultLayout.meta.title"),
-			description: t("DefaultLayout.meta.description"),
-		};
-		return [{ type: "application/ld+json", innerHTML: JSON.stringify(jsonLd, safeJsonLdReplacer) }];
-	}),
+});
+useJsonLd(() => {
+	const baseUrl = env.public.app.baseUrl;
+	const organization: Organization = {
+		"@type": "Organization",
+		"@id": createJsonLdId(baseUrl, "organization"),
+		name: t("DefaultLayout.meta.title"),
+		url: String(createUrl({ baseUrl, pathname: withBasePath("/") })),
+		logo: String(createUrl({ baseUrl, pathname: withBasePath("/android-chrome-512x512.png") })),
+		email: "openatlas@oeaw.ac.at",
+		sameAs: ["https://github.com/craws/OpenAtlas"],
+		parentOrganization: {
+			"@type": "ResearchOrganization",
+			name: "Austrian Centre for Digital Humanities and Cultural Heritage",
+			url: "https://www.oeaw.ac.at/acdh",
+			parentOrganization: {
+				"@type": "ResearchOrganization",
+				name: "Austrian Academy of Sciences",
+				url: "https://www.oeaw.ac.at/",
+			},
+		},
+	};
+	const website: WebSite = {
+		"@type": "WebSite",
+		"@id": createJsonLdId(baseUrl, "website"),
+		name: t("DefaultLayout.meta.title"),
+		description: t("DefaultLayout.meta.description"),
+		url: String(createUrl({ baseUrl, pathname: withBasePath("/") })),
+		inLanguage: locale.value,
+		publisher: { "@id": createJsonLdId(baseUrl, "organization") },
+	};
+	return { "@context": "https://schema.org", "@graph": [organization, website] };
 });
 </script>
 <template>
