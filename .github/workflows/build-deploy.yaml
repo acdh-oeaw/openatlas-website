@@ -69,7 +69,22 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
+
+      - name: Set up pnpm and Node.js
+        id: setup
+        uses: pnpm/setup@v3
+        with:
+          cache: true
+          install: false
+
+      - name: Resolve Docker versions
+        id: versions
+        env:
+          NODE_VERSION: "${{ steps.setup.outputs.runtime-version }}"
+        run: |
+          echo "node=${NODE_VERSION#v}" >> "$GITHUB_OUTPUT"
+          echo "pnpm=$(pnpm --version)" >> "$GITHUB_OUTPUT"
 
       - name: Set up docker buildx
         uses: docker/setup-buildx-action@v4
@@ -98,6 +113,8 @@ jobs:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
+            "NODE_VERSION=${{ steps.versions.outputs.node }}"
+            "PNPM_VERSION=${{ steps.versions.outputs.pnpm }}"
             "NUXT_PUBLIC_APP_BASE_URL=${{ needs.vars.outputs.public_url }}"
             "NUXT_PUBLIC_APP_BOTS=${{ vars.NUXT_PUBLIC_APP_BOTS }}"
             "NUXT_PUBLIC_APP_GOOGLE_SITE_VERIFICATION=${{ vars.NUXT_PUBLIC_APP_GOOGLE_SITE_VERIFICATION }}"

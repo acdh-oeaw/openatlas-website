@@ -15,14 +15,8 @@ on:
 jobs:
   validate:
     name: Validate
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
-
-    strategy:
-      fail-fast: true
-      matrix:
-        node-version: [26.12.1]
-        os: [ubuntu-24.04]
 
     env:
       NUXT_PUBLIC_APP_BASE_URL: "http://localhost:3000"
@@ -35,17 +29,13 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
+      - name: Set up pnpm and Node.js
+        uses: pnpm/setup@v3
         with:
           cache: true
-
-      - name: Use node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v6
-        with:
-          node-version: ${{ matrix.node-version }}
+          install: false
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -68,11 +58,11 @@ jobs:
           echo "PLAYWRIGHT_VERSION=$PLAYWRIGHT_VERSION" >> $GITHUB_ENV
 
       - name: Cache playwright browsers
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         id: cache-playwright-browsers
         with:
           path: "~/.cache/ms-playwright"
-          key: ${{ matrix.os }}-playwright-browsers-${{ env.PLAYWRIGHT_VERSION }}
+          key: ubuntu-24.04-playwright-browsers-${{ env.PLAYWRIGHT_VERSION }}
 
       - name: Install playwright browsers
         if: steps.cache-playwright-browsers.outputs.cache-hit != 'true'
@@ -82,14 +72,14 @@ jobs:
         run: pnpm exec playwright install-deps
 
       - name: Cache nuxt build output
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             .nuxt
             dist
-          key: ${{ matrix.os }}-nuxt-${{ hashFiles('dist') }}
+          key: ubuntu-24.04-nuxt-${{ hashFiles('dist') }}
           restore-keys: |
-            ${{ matrix.os }}-nuxt-
+            ubuntu-24.04-nuxt-
 
       - name: Build app
         run: pnpm run build
