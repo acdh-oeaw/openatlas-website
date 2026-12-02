@@ -1,5 +1,7 @@
 <script lang="ts" setup>
 import type { NuxtLinkProps } from "#app";
+import githubIcon from "@/assets/images/GitHub_Invertocat_Black.png";
+import logo from "@/assets/images/logo-without-text.png";
 
 const t = useTranslations();
 const mobileMenuOpen = ref(false);
@@ -66,11 +68,13 @@ const closeMobileMenu = () => {
 	<header>
 		<div class="container flex items-center justify-between gap-4 py-4">
 			<NuxtLink href="/">
-				<NuxtImg
+				<img
 					alt=""
 					class="block object-contain max-w-15"
-					preload
-					src="/assets/images/logo-without-text.png"
+					fetchpriority="high"
+					height="116"
+					:src="logo"
+					width="111"
 				/>
 				<span class="sr-only">{{ t("AppHeader.links.home") }}</span>
 			</NuxtLink>
@@ -98,11 +102,13 @@ const closeMobileMenu = () => {
 
 					<li>
 						<UDropdownMenu :items="githubItems" class="inline-flex" size="lg" :arrow="true">
-							<NuxtImg
+							<img
 								alt=""
-								preload
 								class="size-7 cursor-pointer m-0 inline-block p-0 font-heading leading-normal opacity-80 transition-opacity hover:opacity-100"
-								src="/assets/images/GitHub_Invertocat_Black.png"
+								height="288"
+								loading="lazy"
+								:src="githubIcon"
+								width="294"
 							/>
 							<span class="sr-only">Link to Github</span>
 						</UDropdownMenu>

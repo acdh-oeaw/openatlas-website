@@ -90,6 +90,7 @@ export default defineContentConfig({
 					.array(
 						z.object({
 							imageSource: z.string(),
+							name: z.string().optional(),
 							imageLink: z.string().optional(),
 						}),
 					)

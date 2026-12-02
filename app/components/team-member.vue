@@ -14,6 +14,10 @@ const props = defineProps<{
 					v-if="props.member.image"
 					:src="props.member.image"
 					:alt="props.member.name"
+					width="160"
+					densities="x1 x2"
+					format="webp"
+					loading="lazy"
 					class="w-40 object-cover"
 				/>
 				<div class="text-xs text-gray-400 mt-2">{{ props.member.credit }}</div>

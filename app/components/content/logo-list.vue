@@ -2,6 +2,7 @@
 type Logo = {
 	image?: string;
 	href?: string;
+	name?: string;
 };
 const props = defineProps<{
 	logos: Array<Logo>;
@@ -25,17 +26,25 @@ const props = defineProps<{
 				rel="noopener noreferrer"
 				class="flex h-10 lg:h-20 items-center justify-center"
 			>
-				<img
+				<NuxtImg
 					:src="logo.image"
-					alt=""
+					:alt="logo.name ?? ''"
+					height="80"
+					densities="x1 x2"
+					:format="logo.image?.endsWith('.svg') ? undefined : 'webp'"
+					loading="lazy"
 					class="block max-w-full h-full max-h-20 w-auto object-contain hover:opacity-80 transition duration-200"
 				/>
 			</NuxtLink>
 
-			<img
+			<NuxtImg
 				v-else
 				:src="logo.image"
-				alt=""
+				:alt="logo.name ?? ''"
+				height="80"
+				densities="x1 x2"
+				:format="logo.image?.endsWith('.svg') ? undefined : 'webp'"
+				loading="lazy"
 				class="block max-w-full h-10 lg:h-20 w-auto object-contain"
 			/>
 		</div>

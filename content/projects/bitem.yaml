@@ -7,12 +7,16 @@ domainTags:
 image: /assets/images/projects/bitem.png
 logos:
   - imageSource: /assets/images/nhm.jpg
-    imageLink: nhm-wien.ac.at
+    name: Natural History Museum Vienna
+    imageLink: https://www.nhm-wien.ac.at/
   - imageSource: /assets/images/lbi.jpg
+    name: Ludwig Boltzmann Institute for Archaeological Prospection and Virtual Archaeology
     imageLink: https://archpro.lbg.ac.at/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
 pi: Viola Winkler, Roland Filzwieser
 presentationSite: https://bitem.at/

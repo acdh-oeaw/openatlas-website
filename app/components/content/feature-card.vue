@@ -2,6 +2,7 @@
 const props = defineProps<{
 	tags?: Array<string>;
 	image?: string;
+	imageAlt?: string;
 	color: boolean;
 }>();
 </script>
@@ -15,7 +16,10 @@ const props = defineProps<{
 			<div v-if="props.image" class="relative aspect-[16/9] sm:aspect-4/3 overflow-hidden">
 				<NuxtImg
 					:src="props.image"
-					:alt="props.image"
+					:alt="props.imageAlt ?? ''"
+					format="webp"
+					sizes="xs:100vw sm:50vw lg:33vw xl:420px"
+					loading="lazy"
 					class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
 				/>
 

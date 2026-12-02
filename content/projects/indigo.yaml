@@ -6,20 +6,28 @@ domainTags:
 image: /assets/images/projects/indigo.jpeg
 logos:
   - imageSource: /assets/images/lbi.jpg
+    name: Ludwig Boltzmann Institute for Archaeological Prospection and Virtual Archaeology
     imageLink: https://archpro.lbg.ac.at/
   - imageSource: /assets/images/TU_Wien.png
+    name: TU Wien
     imageLink: https://www.tuwien.at/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/vienna.png
+    name: City of Vienna
     imageLink: https://www.wien.gv.at/
   - imageSource: /assets/images/spraycity2.png
+    name: Spraycity
     imageLink: https://spraycity.at/
   - imageSource: /assets/images/gifle.jpg
+    name: GIFLE, Universitat Politècnica de València
     imageLink: https://gifle.webs.upv.es/home.html
   - imageSource: /assets/images/vrvis.png
+    name: VRVis
     imageLink: https://www.vrvis.at/
 pi: 'Geert Verhoeven, Norbert Pfeifer '
 statusTags:

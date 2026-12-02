@@ -89,6 +89,12 @@ export default defineNuxtConfig({
 		locales: files,
 		strategy: "no_prefix",
 	},
+	image: {
+		ipx: {
+			/** Cache optimized images for a week. Image urls are not content-hashed. */
+			maxAge: 60 * 60 * 24 * 7,
+		},
+	},
 	imports: {
 		dirs: ["@/config/"],
 	},
@@ -116,6 +122,12 @@ export default defineNuxtConfig({
 				...locales.map((locale) => `/${locale}/opengraph-image.png`),
 			],
 			crawlLinks: true,
+		},
+	},
+	routeRules: {
+		/** Static images in `public/` are not content-hashed, so cache for a week only. */
+		"/assets/images/**": {
+			headers: { "cache-control": "public, max-age=604800, stale-while-revalidate=86400" },
 		},
 	},
 	runtimeConfig: {

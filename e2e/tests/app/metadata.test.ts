@@ -1,7 +1,6 @@
 import { assert, createUrl, removeTrailingSlash } from "@acdh-oeaw/lib";
 
 import { locales } from "@/config/i18n.config";
-import { escape } from "@/utils/safe-json-ld-replacer";
 import { expect, test } from "~/e2e/lib/test";
 
 assert(
@@ -111,13 +110,27 @@ test.describe("metadata", () => {
 				.locator('script[type="application/ld+json"]')
 				.textContent();
 
-			// oxlint-disable-next-line playwright/prefer-web-first-assertions
-			expect(metadata).toBe(
-				JSON.stringify({
-					"@context": "https://schema.org",
+			// characters which could break out of the script element must be escaped.
+			expect(metadata).not.toMatch(/[<>&]/);
+
+			const jsonLd = JSON.parse(metadata!) as { "@context": string; "@graph": Array<object> };
+			const organizationId = `${String(createUrl({ baseUrl, pathname: "/" }))}#organization`;
+
+			expect(jsonLd["@context"]).toBe("https://schema.org");
+			expect(jsonLd["@graph"]).toContainEqual(
+				expect.objectContaining({
+					"@type": "Organization",
+					"@id": organizationId,
+					name: i18n.t("DefaultLayout.meta.title"),
+				}),
+			);
+			expect(jsonLd["@graph"]).toContainEqual(
+				expect.objectContaining({
 					"@type": "WebSite",
-					name: escape(i18n.t("DefaultLayout.meta.title")),
-					description: escape(i18n.t("DefaultLayout.meta.description")),
+					name: i18n.t("DefaultLayout.meta.title"),
+					description: i18n.t("DefaultLayout.meta.description"),
+					inLanguage: locale,
+					publisher: { "@id": organizationId },
 				}),
 			);
 		}

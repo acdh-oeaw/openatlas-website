@@ -2,6 +2,8 @@
 import { MailIcon } from "@lucide/vue";
 
 import type { NuxtLinkProps } from "#app";
+import logo from "@/assets/images/oad-logo-dark.png";
+
 const t = useTranslations();
 const contentLinks = computed(() => {
 	return {
@@ -105,12 +107,15 @@ const demoLinks = computed(() => {
 					<!-- Logo / Contact -->
 					<div class="grid grid-rows-[auto_1fr] gap-4 md:ml-auto">
 						<NuxtLink href="/">
-							<NuxtImg
+							<img
 								alt=""
 								class="block w-50 max-w-full object-contain"
-								preload
-								src="/assets/images/oad-logo-dark.png"
+								height="151"
+								loading="lazy"
+								:src="logo"
+								width="414"
 							/>
+							<span class="sr-only">{{ t("AppFooter.links.home") }}</span>
 						</NuxtLink>
 						<ul class="flex flex-col gap-2" role="list">
 							<li>

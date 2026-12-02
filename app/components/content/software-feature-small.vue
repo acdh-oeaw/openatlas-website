@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const props = defineProps<{
 	image?: string;
+	imageAlt?: string;
 	ascpectVideo?: boolean;
 	video?: string;
 	buttonLinks?: Array<{ title: string; link: string }>;
@@ -39,8 +40,10 @@ const props = defineProps<{
 					<NuxtImg
 						v-else-if="props.image"
 						:src="props.image"
-						:alt="props.image"
-						preload
+						:alt="props.imageAlt ?? ''"
+						format="webp"
+						sizes="sm:100vw lg:50vw xl:640px"
+						loading="lazy"
 						class="absolute inset-0 z-50 object-cover size-full rounded-3xl bg-white"
 						:class="props.shadow ? 'shadow-xl/20' : ''"
 					/>

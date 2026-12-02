@@ -7,8 +7,10 @@ domainTags:
 image: /assets/images/projects/dancem.jpg
 logos:
   - imageSource: /assets/images/gwzo.jpg
-    imageLink: leibniz-gwzo.de
+    name: Leibniz Institute for the History and Culture of Eastern Europe
+    imageLink: https://leibniz-gwzo.de/
   - imageSource: /assets/images/stadtmuseum_st_poelten.jpg
+    name: Stadtmuseum St. Pölten
     imageLink: http://stadtmuseum-stpoelten.at/
 pi: Kristin Opitz
 statusTags:

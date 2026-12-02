@@ -14,6 +14,10 @@ const props = defineProps<{
 					v-if="props.software.image"
 					:src="props.software.image"
 					:alt="props.software.name"
+					width="160"
+					densities="x1 x2"
+					format="webp"
+					loading="lazy"
 					class="w-40 h-fit object-contain"
 				/>
 			</div>

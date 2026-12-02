@@ -8,12 +8,16 @@ domainTags:
 image: /assets/images/projects/femcare.jpg
 logos:
   - imageSource: /assets/images/novetus.svg
+    name: Novetus
     imageLink: https://www.novetus.at/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/fwf.png
+    name: Austrian Science Fund
     imageLink: https://www.fwf.ac.at/
 pi: Michaela Binder
 presentationSite: https://discover-femcarevienna.openatlas.eu/

@@ -7,14 +7,19 @@ domainTags:
 image: /assets/images/projects/approaching_byzantium.png
 logos:
   - imageSource: /assets/images/jgu.png
+    name: Johannes Gutenberg University Mainz
     imageLink: https://www.uni-mainz.de/
   - imageSource: /assets/images/oeaw.png
+    name: Austrian Academy of Sciences
     imageLink: https://www.oeaw.ac.at/
   - imageSource: /assets/images/acdh.svg
+    name: Austrian Centre for Digital Humanities and Cultural Heritage
     imageLink: https://www.oeaw.ac.at/acdh/
   - imageSource: /assets/images/dfg.png
+    name: German Research Foundation
     imageLink: https://www.dfg.de
   - imageSource: /assets/images/leibniz_byzanz.jpg
+    name: "Leibniz ScienceCampus Mainz: Byzantium between Orient and Occident"
     imageLink: https://www.byzanz-mainz.de/index.php?L=1
 pi: Nicholas Melvani
 presentationSite: https://approaching-byzantium.openatlas.eu/

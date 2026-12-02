@@ -7,6 +7,7 @@ export type ButtonContent = {
 
 const props = defineProps<{
 	image?: string;
+	imageAlt?: string;
 	imageSide?: "left" | "right";
 	variant?: "default" | "dark";
 	shadow?: boolean;
@@ -30,6 +31,10 @@ const props = defineProps<{
 			<NuxtImg
 				v-if="imageSide === 'left'"
 				:src="image"
+				:alt="props.imageAlt ?? ''"
+				format="webp"
+				sizes="sm:100vw lg:50vw xl:640px"
+				loading="lazy"
 				class="order-2 md:order-1"
 				:class="props.shadow ? 'shadow-xl/20 rounded-lg aspect-4/3' : 'aspect-4/3'"
 			/>
@@ -59,6 +64,10 @@ const props = defineProps<{
 			<NuxtImg
 				v-if="imageSide === 'right'"
 				:src="image"
+				:alt="props.imageAlt ?? ''"
+				format="webp"
+				sizes="sm:100vw lg:50vw xl:640px"
+				loading="lazy"
 				class="order-2 md:order-2"
 				:class="
 					props.shadow

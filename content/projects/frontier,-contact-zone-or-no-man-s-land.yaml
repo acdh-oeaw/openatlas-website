@@ -6,12 +6,16 @@ domainTags:
 image: /assets/images/projects/frontier.png
 logos:
   - imageSource: /assets/images/uni_vienna.png
+    name: University of Vienna
     imageLink: https://www.univie.ac.at/
   - imageSource: /assets/images/fwf.png
+    name: Austrian Science Fund
     imageLink: https://www.fwf.ac.at/
   - imageSource: /assets/images/mu.png
+    name: Masaryk University
     imageLink: https://www.muni.cz/
   - imageSource: /assets/images/gacr.png
+    name: Czech Science Foundation
     imageLink: https://gacr.cz/
 pi: 'Stefan Eichert, Jiří Macháček '
 projectLink: https://openatlas.eu/gkn/
