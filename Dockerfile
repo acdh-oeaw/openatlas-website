@@ -6,6 +6,9 @@
 # build
 FROM node:24-alpine AS build
 
+# The pnpm-managed Node.js runtime needs libatomic on Alpine.
+RUN apk add --no-cache libatomic
+
 ENV PNPM_HOME="/pnpm"
 ENV PATH="${PNPM_HOME}/bin:${PATH}"
 ENV PNPM_VERSION=12.23.0
