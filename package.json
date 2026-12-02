@@ -1,4 +1,5 @@
 {
+	"$schema": "https://www.schemastore.org/package",
 	"name": "@acdh-oeaw/app",
 	"private": true,
 	"license": "MIT",
@@ -112,14 +113,14 @@
 		},
 		"runtime": {
 			"name": "node",
-			"version": "26.12.1",
+			"version": "^26.12.1",
 			"onFail": "download"
 		}
 	},
 	"engines": {
 		"runtime": {
 			"name": "node",
-			"version": "26.12.1",
+			"version": "^26.12.1",
 			"onFail": "download"
 		}
 	}
