@@ -1,18 +1,17 @@
 # syntax=docker/dockerfile:1
 
+ARG NODE_VERSION
+
 # using alpine base image to avoid `sharp` memory leaks.
 # @see https://sharp.pixelplumbing.com/install#linux-memory-allocator
 
 # build
-FROM node:24-alpine AS build
-
-# The pnpm-managed Node.js runtime needs libatomic on Alpine.
-RUN apk add --no-cache libatomic
+FROM node:${NODE_VERSION:?required}-alpine AS build
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="${PNPM_HOME}/bin:${PATH}"
-ENV PNPM_VERSION=12.23.0
-RUN wget -qO- https://get.pnpm.io/install.sh | ENV="$HOME/.shrc" SHELL="$(which sh)" sh -
+ARG PNPM_VERSION=12.23.0
+RUN npm install --global "pnpm@${PNPM_VERSION:?required}"
 
 RUN mkdir /app && chown -R node:node /app
 WORKDIR /app
@@ -46,7 +45,7 @@ ENV NODE_ENV=production
 RUN pnpm run build
 
 # serve
-FROM node:24-alpine AS serve
+FROM node:${NODE_VERSION}-alpine AS serve
 
 RUN mkdir /app && chown -R node:node /app
 WORKDIR /app
