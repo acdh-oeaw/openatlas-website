@@ -75,6 +75,7 @@ jobs:
         id: setup
         uses: pnpm/setup@v3
         with:
+          cache: true
           install: false
 
       - name: Resolve Docker versions
