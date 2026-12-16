@@ -100,6 +100,22 @@ test.describe("app", () => {
 		expect(status).toBe(200);
 	});
 
+	for (const [from, to] of [
+		["/cooperation", "/collaborate"],
+		["/cooperation/information", "/collaborate"],
+		["/features", "/openatlas"],
+		["/index.html", "/"],
+		["/mission", "/mission-statement"],
+		["/projects", "/cooperations"],
+	] as const) {
+		test(`should permanently redirect legacy path ${from}`, async ({ request }) => {
+			const response = await request.get(from, { maxRedirects: 0 });
+
+			expect(response.status()).toBe(308);
+			expect(response.headers().location).toBe(to);
+		});
+	}
+
 	test("should skip to main content with skip-link", async ({ createIndexPage }) => {
 		const { indexPage } = await createIndexPage();
 		await indexPage.goto();
