@@ -9,4 +9,4 @@ order: 2
 role: Logo Design and Design Consulting
 ---
 
-Jan is a freelance graphic designer, illustrator and art director at [https://www.sci-vi.at)](https://www.sci-vi.at)) in Vienna, Austria. He has plenty of experience working with local as well as international brands and has created a range of OpenAtlas project logos.
+Jan is a freelance graphic designer, illustrator and art director at [janbelik.com](https://janbelik.com) in Vienna, Austria. He has plenty of experience working with local as well as international brands and has created a range of OpenAtlas project logos.
