@@ -129,6 +129,13 @@ export default defineNuxtConfig({
 		"/assets/images/**": {
 			headers: { "cache-control": "public, max-age=604800, stale-while-revalidate=86400" },
 		},
+		/** Legacy paths from the previous flask-based website. */
+		"/cooperation": { redirect: { to: "/collaborate", statusCode: 308 } },
+		"/cooperation/information": { redirect: { to: "/collaborate", statusCode: 308 } },
+		"/features": { redirect: { to: "/openatlas", statusCode: 308 } },
+		"/index.html": { redirect: { to: "/", statusCode: 308 } },
+		"/mission": { redirect: { to: "/mission-statement", statusCode: 308 } },
+		"/projects": { redirect: { to: "/cooperations", statusCode: 308 } },
 	},
 	runtimeConfig: {
 		public: {
