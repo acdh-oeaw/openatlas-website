@@ -107,7 +107,6 @@ export default defineNuxtConfig({
 		"@nuxt/scripts",
 		"@nuxt/test-utils",
 		"@nuxtjs/i18n",
-		"@vueuse/nuxt",
 		"@nuxt/content",
 		"nuxt-studio",
 		"@nuxt/ui",

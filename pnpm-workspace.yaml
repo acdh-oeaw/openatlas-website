@@ -1,15 +1,12 @@
 allowBuilds:
-  '@intlify/vue-i18n-bridge': true
-  '@intlify/vue-router-bridge': true
-  '@parcel/watcher': true
-  better-sqlite3: true
   esbuild: true
   lefthook: true
-  sharp: true
-  unrs-resolver: false
-  vue-demi: true
+  vue-demi: false
 
 autoDedupe: true
+
+catalog:
+  sharp: ^0.35.6
 
 engineStrict: true
 
@@ -19,7 +16,11 @@ lockfile:
 minimumReleaseAge: 1440
 
 overrides:
-  sharp: $sharp
+  sharp: 'catalog:'
+
+permissions:
+  vue-router:
+    skills: false
 
 saveTypes: true
 
