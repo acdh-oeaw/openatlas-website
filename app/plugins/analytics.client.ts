@@ -4,18 +4,14 @@ export default defineNuxtPlugin(() => {
 	const env = useRuntimeConfig();
 	const { matomoBaseUrl, matomoId } = env.public.app;
 
-	if (
-		!isNonEmptyString(matomoBaseUrl) ||
-		/** Nuxt tries to type-cast env vars. @see {@link https://github.com/nuxt/nuxt/issues/24812} */
-		typeof matomoId !== "number"
-	) {
+	if (!isNonEmptyString(matomoBaseUrl) || !isNonEmptyString(matomoId)) {
 		return;
 	}
 
 	/** Provided by `@nuxt/scripts`. */
 	const { proxy } = useScriptMatomoAnalytics({
 		matomoUrl: matomoBaseUrl,
-		siteId: String(matomoId),
+		siteId: matomoId,
 		disableCookies: true,
 		enableLinkTracking: true,
 	});
