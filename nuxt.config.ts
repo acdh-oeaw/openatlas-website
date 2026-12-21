@@ -72,6 +72,8 @@ export default defineNuxtConfig({
 			},
 		},
 		inlineRouteRules: true,
+		/** `nuxt-studio` server utils import `useRuntimeConfig` from `#imports`. */
+		nitroAutoImports: true,
 	},
 	future: {
 		compatibilityVersion: 5,
